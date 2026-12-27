@@ -1,0 +1,27 @@
+// Worked clues: how to reason from a clue to an answer.
+CLUES.push(
+  { id: 'c1', a: 'Australia', alts: [], clue: 'Its capital is Canberra, though its largest city hosted the 2000 Summer Olympics.',
+    asks: 'A country. “Its capital” gives that away before anything else.',
+    give: ['Canberra', '2000 Summer Olympics'], think: 'You have two ways in. If Canberra means nothing to you, use the other: the 2000 Olympics were in Sydney, and Sydney is in Australia. Most clues give you a second route like this.' },
+  { id: 'c2', a: 'Centipede', alts: ['centipedes'], clue: 'Its name comes from the Latin for “hundred feet,” but this arthropod usually has fewer.',
+    asks: 'An animal, specifically an arthropod: an insect, spider, crab or something with many legs.',
+    give: ['hundred feet', 'arthropod'], think: 'Translate the hint. “Cent” means hundred, as in century, and “ped” means foot, as in pedal. Put them together and you have built the word. A millipede would be “thousand feet.”' },
+  { id: 'c3', a: 'Alexander Graham Bell', alts: ['bell', 'graham bell'], clue: 'This Scottish-born inventor’s 1876 patent has been ringing ever since.',
+    asks: 'A person, an inventor.',
+    give: ['1876', 'ringing'], think: 'An odd word choice is usually a hint. Why “ringing”? What rings and dates from the 1870s? The telephone. The pun also points at the inventor’s own name: Bell.' },
+  { id: 'c4', a: 'Istanbul', alts: [], clue: 'Once called Constantinople, this city sits on two continents.',
+    asks: 'A city. “Once called” tells you to give its modern name.',
+    give: ['Constantinople', 'two continents'], think: 'Where do two continents meet closely enough for one city to cover both? Europe and Asia meet in Turkey, at the Bosporus. Its biggest city is Istanbul. Ankara, the capital, is entirely in Asia.' },
+  { id: 'c5', a: 'Mercury', alts: [], clue: 'This metal is liquid at room temperature and shares its name with a planet.',
+    asks: 'A metal that is also a planet.',
+    give: ['liquid at room temperature', 'planet'], think: 'When a clue sets two conditions, run through the shorter list. There are only eight planets, and just one is also a metal: Mercury. You can get this without knowing any chemistry.' },
+  { id: 'c6', a: 'Krakatoa', alts: ['krakatau'], clue: 'The 1883 eruption of this volcano, between Java and Sumatra, was heard about 3,000 miles away.',
+    asks: 'A volcano.',
+    give: ['1883', 'between Java and Sumatra'], think: 'Place it first. Java and Sumatra are in Indonesia, which rules out Vesuvius (Italy) and Etna (Sicily). The famous Indonesian volcano from the 1800s with a legendary boom is Krakatoa. The other candidate, Tambora, erupted in 1815 and isn’t between those islands.' },
+  { id: 'c7', a: 'Henrik Ibsen', alts: ['ibsen'], clue: 'This Norwegian playwright ended A Doll’s House with the slam of a door.',
+    asks: 'A playwright from Norway.',
+    give: ['Norwegian playwright', 'A Doll’s House'], think: 'Nationality plus job often leaves one likely name. Quizzes come back to the same few people: Norwegian playwright means Ibsen, Norwegian painter means Munch, Norwegian composer means Grieg. These pairs are worth learning as shortcuts.' },
+  { id: 'c8', a: 'Two', alts: ['2'], clue: 'It’s the number of cities in the title of an 1859 Dickens novel.',
+    asks: 'A number, not the book. Many people would blurt out the title.',
+    give: ['number of cities', 'Dickens'], think: 'The novel is A Tale of Two Cities, but the clue asks for the number. Always check what “it” or “this” refers to before you answer.' }
+);
