@@ -30,11 +30,24 @@ the newer one is kept. Don't upload these files to GitHub, because a public repo
 - **Reviews:** 1, 3, 7, 14, 30, 60, 120, then 240 days apart. A miss comes back tomorrow and drops two levels.
   A correct blind guess doesn't move up.
 - **New facts:** up to 5 a day, from one block at a time, switching between your two active subjects.
-- **New blocks:** each starts with a pretest. The next one opens when you remember 85% (11 of 12) on a later day.
-- **Subjects:** two are active at a time. When one is finished, the next starts. Change the order under Progress.
-- **Reported facts:** "Something's wrong with this fact" stops it being asked until its text changes on the site.
-- **Backlog:** with more than 30 reviews due, new facts pause.
+- **Daily time:** 10, 20 or 30 minutes, set under Progress. Reviews, new facts (5, 8 or 12 a day) and the backlog limit
+  (30, 60 or 90 reviews due) change together. Above that limit, new facts pause.
+- **New blocks:** each starts with a pretest. A block is passed when you remember 85% (11 of 12) on a later day. A pass is kept.
+- **Subjects:** two are active at a time. After two blocks, a subject gives its place to the one furthest behind.
+  "Do next" under Progress puts a subject at the front of the line.
+- **Mistakes:** "Something's wrong with this fact" lets you correct it on the spot, or report it so it stops being asked.
+  A correction is used until that fact changes in an uploaded file; then the file wins.
+- **Mock tests:** 50 clues, 15 seconds each, never used in lessons. They don't affect your reviews unless you add a miss.
+- **Reports:** results before December 29, 2026 are left out of Progress and the summary. Change the day under Data.
 - A day ends at 3 am.
+
+## Adding facts without any files
+
+Under **Add** you can add single facts, or a whole block by pasting lines like this:
+
+    clue | answer | other answers | explanation
+
+Those stay in your browser with your progress, and are included when you download your data.
 
 ## Adding content
 
@@ -60,5 +73,7 @@ ADD({ track: 'myth', name: 'Myth and religion', blocks: [      // the same track
       q: ['clue', 'clue', 'clue'],                             // three different ways in to the same answer
       why: 'One or two sentences that make it stick.' } ] } ] });
 ```
+
+Worked clues are in `clues.js` and mock tests are in `tests.js`; both files start with a note on their format.
 
 Run `node check.js` in this folder before uploading. It finds duplicates, clashes and format mistakes, but not wrong facts.

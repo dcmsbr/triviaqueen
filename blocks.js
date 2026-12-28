@@ -4,5 +4,7 @@ window.CONTENT_FILES = [
   'content-science.js',
   'content-literature.js',
   'content-myth.js',
-  'content-world-history.js'
+  'content-world-history.js',
+  'content-world-geography.js',
+  'content-us-history.js'
 ];

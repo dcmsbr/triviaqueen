@@ -1,5 +1,5 @@
 // Loads the content files listed in blocks.js, then the site. A broken or missing content file is skipped and reported.
-window.TRACKS = []; window.CLUES = []; window.CONTENT_PROBLEMS = [];
+window.TRACKS = []; window.CLUES = []; window.CLUE_TYPES = []; window.TESTS = []; window.CONTENT_PROBLEMS = [];
 let added = 0;
 // Every content file calls ADD once. Several files can add blocks to the same subject.
 function ADD(t) {
@@ -21,5 +21,5 @@ function ADD(t) {
     document.body.append(s);
   };
   list.forEach(f => load(f, true));
-  ['clues.js', 'core.js', 'app.js'].forEach(f => load(f));
+  ['clues.js', 'tests.js', 'core.js', 'app.js'].forEach(f => load(f + '?v=2')); // raise this number (and the two in index.html) when these files change, so browsers fetch them together
 })();
